@@ -1,1 +1,1 @@
-Welcome to the apheleia-ui wiki!
+*[Apheleia Button](https://github.com/GeorgeHester/apheleia-ui/wiki/Apheleia-Button)
